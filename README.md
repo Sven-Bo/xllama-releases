@@ -25,7 +25,7 @@ Requires desktop Excel 2016 or newer on 64-bit Windows, the matching .NET 10 Des
 - Compact spreadsheet attachments, including separate selected ranges.
 - `XLLAMA.PROMPT` and `XLLAMA.EXTRACT` worksheet formulas.
 - Connection status, model management and Help → Diagnostics.
-- Free: 10 chat responses per day and five formula cells per workbook. Optional Pro licensing unlocks unlimited chat and formulas, plus conversion to values.
+- Free: 20 AI responses in total, shared by chat and formulas, and five formula cells per workbook. Pro is a one-time payment for unlimited chat and formulas, plus conversion to values.
 
 ## Updates and removal
 
@@ -39,4 +39,4 @@ This repository contains distribution information, not the application source pr
 
 Downloads contain compiled XLL/DLL files and the interface assets needed to run XLlama. IT deployment scripts and interface HTML/CSS/JavaScript are readable. Compiled .NET assemblies can be decompiled; neither packaging format guarantees source secrecy. Developer credentials and customer data are not included.
 
-Version **1.0.0** is unsigned. Windows and company policies may block scripts or add-ins; a ZIP does not bypass those rules. `SHA256SUMS.txt` on the release verifies download integrity, not publisher identity. See release notes for the tested scope.
+The installer is unsigned. Windows and company policies may block scripts or add-ins; a ZIP does not bypass those rules. `SHA256SUMS.txt` on the release verifies download integrity, not publisher identity. See release notes for the tested scope.
