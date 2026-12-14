@@ -13,11 +13,13 @@ The installer is attached to the [latest release](https://github.com/Sven-Bo/xll
 
 Save your work and close Excel. Run `XLlama-Setup.exe`, then reopen Excel and select **XLlama** in the ribbon. Setup checks the required components. Start Ollama and choose or download a local model in XLlama.
 
-Requires desktop Excel 2016 or newer on 64-bit Windows, the matching .NET 10 Desktop Runtime, WebView2, and Ollama. The installer contains x86/x64 Excel payloads; actual Excel testing has covered 64-bit Excel. EXTRACT requires dynamic arrays. Native ARM64 Excel, Mac and Excel for the web are unsupported.
+Requires desktop Excel 2016 or newer on 64-bit Windows, the matching .NET 10 Desktop Runtime, WebView2, and Ollama. The installer contains x86/x64 Excel payloads; both have been tested in Excel. EXTRACT requires dynamic arrays. Native ARM64 Excel, Mac and Excel for the web are unsupported.
 
 ## Features
 
 - Local Ollama chat, streamed Markdown answers and saved conversations.
+- Questions about numbers (totals, counts, top 10, growth, price versus quantity) are calculated from all visible rows, up to 200,000. The result table and what was calculated are shown.
+- The Models page recommends a local model for your computer.
 - Compact spreadsheet attachments, including separate selected ranges.
 - `XLLAMA.PROMPT` and `XLLAMA.EXTRACT` worksheet formulas.
 - Connection status, model management and Help → Diagnostics.
